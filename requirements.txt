@@ -1,0 +1,10 @@
+requests
+python-dotenv
+gradio
+openai
+pillow
+google-generativeai
+huggingface_hub
+streamlit
+transformers
+torch
